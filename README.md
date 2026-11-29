@@ -1,5 +1,6 @@
 # Awesome Mental Health [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+
 A curated list of anything remotely related to mental health, sorted by alphabetical order.
 
 ## Contents
@@ -34,6 +35,7 @@ A curated list of anything remotely related to mental health, sorted by alphabet
 ## Platforms
 - [kuakua.app](https://kuakua.app/) - A platform that collects and shares mental health resources with you.
 - [if-me.org](https://www.if-me.org/) - Platform for sharing your mental health experiences with the people you choose.
+- [OshoLive](https://osholive.com/) - Online archive of Osho’s discourses with an AI guide, meditation resources, and topic guides for exploring his teachings.
 - [Vrendle](https://vrendle.com) - Virtual Reality platform for mental healthcare providers.
 
 ## Resources
